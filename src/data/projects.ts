@@ -63,6 +63,7 @@ export const projects: Project[] = [
     description: "AI Instagram DM automation for Shopify product conversations",
     url: "https://dmreplyr.app/",
     tags: ["saas"],
+    thumbnail: "/apps/replyr.jpg",
   },
   {
     name: "manygit",
