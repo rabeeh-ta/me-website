@@ -60,7 +60,11 @@ export default async function Home() {
       {/* footer */}
       <footer className="mt-16 pt-4 border-t border-border">
         <p className="text-sm text-muted">
-          built poorly with next.js.{" "}
+          built poorly with next.js, running on cloudflare via{" "}
+          <a href="https://opennext.js.org" target="_blank" rel="noopener noreferrer">
+            opennext
+          </a>
+          .{" "}
           <a
             href="https://github.com/rabeeh-ta/me-website"
             target="_blank"

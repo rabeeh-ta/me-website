@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useState } from "react";
 import ProjectCard from "@/components/ProjectCard";
 import type { Project } from "@/data/projects";
@@ -126,6 +127,9 @@ export default function Portfolio({ projects }: { projects: Project[] }) {
               {tab}
             </button>
           ))}
+          <Link href="/apps" className="text-muted no-underline hover:text-foreground">
+            apps ↗
+          </Link>
         </div>
       </div>
       <hr className="mt-2 mb-2 border-border" />

@@ -31,13 +31,15 @@ body {
     Roboto, sans-serif;
 }
 
-a {
-  color: var(--foreground);
-  text-decoration: underline;
-  text-underline-offset: 3px;
-  text-decoration-thickness: 1px;
-}
+@layer base {
+  a {
+    color: var(--foreground);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    text-decoration-thickness: 1px;
+  }
 
-a:hover {
-  text-decoration-thickness: 2px;
+  a:hover {
+    text-decoration-thickness: 2px;
+  }
 }
